@@ -1,16 +1,23 @@
-# React + Vite
+# Talha Zubair — Technical Content Engineer & SEO Architect
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Interactive, dark-themed portfolio showcasing my work in Technical Content Engineering, Headless CMS pipelines (Sanity), automated JSON-LD SEO workflows, and custom Python AI chatbots.
 
-Currently, two official plugins are available:
+## ✨ Features
+- **Executive Emerald & Gold Aesthetic** with refined calligraphy (`Alex Brush` & `Playfair Display`)
+- **Custom Zero-Dependency Canvas Particle Background** with mouse interactivity
+- **Live Terminal Animation** highlighting the StructuraFlow pipeline
+- **Fully Responsive** modern layout built with glassmorphism and smooth Framer Motion animations
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tech Stack
+- **Frontend:** React, Vite, Tailwind CSS
+- **Animations:** Framer Motion, HTML5 Canvas
+- **Icons:** Lucide React
 
-## React Compiler
+## 🚀 Featured Projects
+- **StructuraFlow:** Automated Python & Sanity CMS pipeline with TypeScript schema validation and FAQPage JSON-LD generation.
+- **AI Chatbot & RAG Assistant:** Custom Python conversational AI using LangChain, Vector DB, and OpenAI API.
+- **AI Prompt Craft Studio:** React & Tailwind workspace for SEO and B2B content engineering prompts.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 📫 Connect With Me
+- **LinkedIn:** [linkedin.com/in/talhazubair212](https://www.linkedin.com/in/talhazubair212)
+- **GitHub:** [github.com/talhazu-dev](https://github.com/talhazu-dev)
