@@ -4,6 +4,7 @@ import {
   ArrowUpRight,
   Code2,
   Globe,
+  Star,
   Terminal as TerminalIcon,
 } from 'lucide-react';
 
@@ -80,6 +81,30 @@ const projects = [
     desc: 'Modern React and Tailwind CSS workspace for crafting, testing, and refining high-impact prompts for SEO, content engineering, and B2B workflows.',
     tech: ['React', 'Tailwind CSS', 'OpenAI API', 'Vercel'],
     github: 'https://github.com/talhazu-dev',
+  },
+];
+
+const testimonials = [
+  {
+    name: 'Project Manager',
+    role: 'B2B Tech & SaaS Delivery',
+    quote:
+      'Talha combines deep technical SEO knowledge with clean execution. His Sanity CMS workflows and structured service pages consistently save our team hours of manual publishing.',
+    rating: 5,
+  },
+  {
+    name: 'Operations Lead',
+    role: 'Middle East E-Commerce Client',
+    quote:
+      'The Python AI chatbot Talha integrated into our website handles customer queries accurately and feels natural. Professional communication and on-time delivery throughout.',
+    rating: 5,
+  },
+  {
+    name: 'Content Strategy Peer',
+    role: 'HealthTech & FinTech Vertical',
+    quote:
+      'Whether it is auditing complex staging pages, fixing schema markup, or translating technical briefs into high-converting copy, Talha brings sharp attention to detail every time.',
+    rating: 5,
   },
 ];
 
@@ -225,6 +250,7 @@ export default function App() {
             <a href="#experience" className="hover:text-emerald-400 transition">experience</a>
             <a href="#skills" className="hover:text-emerald-400 transition">skills</a>
             <a href="#projects" className="hover:text-emerald-400 transition">projects</a>
+            <a href="#testimonials" className="hover:text-emerald-400 transition">reviews</a>
             <a href="#contact" className="hover:text-amber-400 transition">contact</a>
           </nav>
         </div>
@@ -472,6 +498,40 @@ export default function App() {
         </div>
       </section>
 
+      {/* Testimonials / Reviews */}
+      <section id="testimonials" className="relative z-10 mx-auto max-w-6xl px-6 py-20">
+        <h2 className="font-display text-3xl font-bold text-white">
+          <span className="mr-3 text-sm font-mono text-amber-400">04</span>Reviews &amp; Testimonials
+        </h2>
+        <div className="mt-10 grid gap-6 md:grid-cols-3">
+          {testimonials.map((t, idx) => (
+            <motion.div
+              key={t.name}
+              initial={{ opacity: 0, y: 18 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: idx * 0.1 }}
+              className="flex flex-col justify-between rounded-2xl border border-white/10 bg-[#08100C]/70 p-6 backdrop-blur-md hover:border-emerald-500/40 transition"
+            >
+              <div>
+                <div className="mb-4 flex items-center gap-1 text-amber-400">
+                  {Array.from({ length: t.rating }).map((_, i) => (
+                    <Star key={i} className="h-4 w-4 fill-amber-400" />
+                  ))}
+                </div>
+                <p className="font-serif italic text-[15px] leading-relaxed text-slate-300">
+                  &ldquo;{t.quote}&rdquo;
+                </p>
+              </div>
+              <div className="mt-6 border-t border-white/10 pt-4">
+                <p className="font-display text-sm font-semibold text-white">{t.name}</p>
+                <p className="text-xs text-emerald-400">{t.role}</p>
+              </div>
+            </motion.div>
+          ))}
+        </div>
+      </section>
+
       {/* Contact Card */}
       <footer id="contact" className="relative z-10 mx-auto max-w-6xl px-6 py-24">
         <div className="rounded-3xl border border-emerald-500/20 bg-gradient-to-br from-emerald-500/10 via-[#08100C]/80 to-amber-500/10 p-10 text-center sm:p-16 backdrop-blur-xl">
@@ -483,7 +543,7 @@ export default function App() {
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <a
-              href="https://www.linkedin.com/in/https:/www.linkedin.com/in/talhazubair212/"
+              href="https://www.linkedin.com/in/talhazubair212"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-emerald-600 via-teal-500 to-amber-500 px-6 py-2.5 text-sm font-semibold text-white hover:opacity-90 transition"
