@@ -10,6 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@tsparticles/react": "^4.6.0",
+    "@tsparticles/slim": "^4.6.0",
     "framer-motion": "^15.0.3",
     "lucide-react": "^1.94.0",
     "react": "^19.3.1",
